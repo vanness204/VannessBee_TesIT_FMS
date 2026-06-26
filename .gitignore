@@ -1,0 +1,17 @@
+node_modules/
+dist/
+*.js
+!*.ts
+
+# Answer key — RAHASIA interviewer
+ANSWER_KEY_INTERVIEWER.md
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Environment
+.env
+.env.local
